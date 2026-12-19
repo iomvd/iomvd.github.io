@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Industrial Organization Montevideo · Members, organizing committee and IO MVD 2026 program.">
+  <meta name="description" content="Industrial Organization Montevideo · Members and IO MVD 2026 program.">
   <meta name="theme-color" content="#111b33">
   <title>IO MVD — Industrial Organization Montevideo</title>
   <meta property="og:title" content="IO MVD — Industrial Organization Montevideo">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://iomvd.github.io/">
-  <meta property="og:description" content="Industrial Organization Montevideo · Members, organizing committee and IO MVD 2026 program.">
+  <meta property="og:description" content="Industrial Organization Montevideo · Members and IO MVD 2026 program.">
   <meta property="og:image" content="https://iomvd.github.io/io-mvd-share-2026.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="800">
@@ -22,11 +22,10 @@
     .hero-copy h2 {font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.045em;margin-bottom:.8rem}
     .hero-copy time {color:var(--muted)}
     .hero-actions {margin-top:1.15rem}
-    .organizers {border-top:1px solid var(--red);padding-top:clamp(2rem,4vw,4rem)}
   </style>
   <script>
     function legacyEventLink() {
-      if (/^#(event-title|keynote|program|research|venue)(-title)?$/.test(location.hash))
+      if (/^#(event-title|keynote|program|research|venue|organizers)(-title)?$/.test(location.hash))
         location.replace('./2026/' + location.hash);
     }
     legacyEventLink();
@@ -44,7 +43,6 @@
       <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">+</span></button>
       <nav class="nav" id="nav" aria-label="Main navigation">
         <a href="#members">Members</a>
-        <a href="#organizers">Organizers</a>
         <a href="./2026/">IO MVD 2026</a>
       </nav>
     </div>
@@ -193,15 +191,6 @@
           <a class="member-email" href="mailto:leandro.zipitria@cienciassociales.edu.uy">leandro.zipitria@cienciassociales.edu.uy</a>
           <a class="member-profile" href="https://leandro-zipitria.com/" aria-label="Website · Leandro Zipitría" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a>
         </li>
-      </ul>
-    </section>
-    <section class="wrap organizers" id="organizers" aria-labelledby="organizers-title">
-      <h2 id="organizers-title">Organizing committee</h2>
-      <ul class="organizer-list">
-        <li><h3>Pablo Blanchard</h3><a href="mailto:pablo.blanchard@fcea.edu.uy">pablo.blanchard@fcea.edu.uy</a></li>
-        <li><h3>Sebastián Fleitas</h3><a href="mailto:sebastian.fleitas@uc.cl">sebastian.fleitas@uc.cl</a></li>
-        <li><h3>Eliana Sena</h3><a href="mailto:esena@sas.upenn.edu">esena@sas.upenn.edu</a></li>
-        <li><h3>Rodrigo Surraco</h3><a href="mailto:rodrigo.surraco@nyu.edu">rodrigo.surraco@nyu.edu</a></li>
       </ul>
     </section>
   </main>
