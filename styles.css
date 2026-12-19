@@ -82,8 +82,8 @@ h2 { font: 400 clamp(2.75rem, 5.6vw, 5rem)/.96 var(--serif); letter-spacing: -.0
 .interlude { background: #f2f3f7; padding-block: .65rem; font-size: .92rem; }
 .keynote-row { border-inline-start: 3px solid var(--red); padding-inline-start: max(calc(clamp(.75rem, 2.8vw, 2rem) - 3px), 0px); grid-template-columns: clamp(6.2rem, 20.05%, 12rem) minmax(0, 1fr); }
 .tag { display: inline-block; margin-inline-start: .4rem; padding: .08rem .35rem; color: var(--rust); background: #f9e7e2; font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; }
-.session-heading { margin-top: 1.75rem; background: #d8eef9; color: #183750; padding-block: .75rem; }
-.session-heading .time { color: #214766; }
+.session-heading { margin-top: 1.75rem; background: #f9e5e1; color: #702f2b; padding-block: .75rem; }
+.session-heading .time { color: #702f2b; }
 .session-heading h3 { font-size: .79rem; letter-spacing: .09em; text-transform: uppercase; }
 .agenda-end { margin-top: 1.25rem; }
 
