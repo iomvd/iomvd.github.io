@@ -162,3 +162,15 @@ h2 { font: 400 clamp(2.75rem, 5.6vw, 5rem)/.96 var(--serif); letter-spacing: -.0
 .button-light:hover {color:white;background:var(--navy)}
 .keynote {margin-top:0}
 @media(max-width:950px){.hero-layout {grid-template-columns:1fr;justify-items:center;gap:2.3rem;padding-block:3rem}.hero h1{max-width:39rem}.hero-copy{text-align:center}.hero-edition,.hero-actions{justify-content:center}.hero-details p:first-child{font-size:clamp(1.4rem,5.5vw,1.85rem)}}
+
+.members { border-top: 3px solid var(--red); padding-block: clamp(2rem,4vw,4rem) clamp(3rem,6vw,6rem); }
+.member-list { list-style:none; padding:0; margin:2rem 0 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:clamp(1.5rem,3vw,3rem); }
+.member-list li { display:flex; flex-direction:column; align-items:flex-start; min-width:0; border-top:1px solid var(--line); padding:1.35rem 0 1.65rem; }
+.member-list h3 { font:400 clamp(1.35rem,1.95vw,1.75rem)/1.14 var(--serif); letter-spacing:-.025em; }
+.member-list p { font-size:.94rem; margin:.4rem 0 .65rem; color:var(--muted); }
+.member-list a { font-size:.88rem; max-width:100%; overflow-wrap:anywhere; text-underline-offset:.2em; }
+.member-email { color:var(--blue); margin-top:auto; }
+.member-profile { color:var(--rust); font-weight:700; text-decoration:none; padding:.65rem 0 .25rem; }
+.member-list a:hover { text-decoration:underline; color:var(--ink); }
+@media(max-width:1000px) { .member-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:680px) { .member-list { grid-template-columns:1fr; } .member-list h3 { font-size:1.55rem; } .nav { gap:0 .85rem; } }
