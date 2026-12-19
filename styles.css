@@ -82,8 +82,8 @@ h2 { font: 400 clamp(2.75rem, 5.6vw, 5rem)/.96 var(--serif); letter-spacing: -.0
 .interlude { background: #f2f3f7; padding-block: .65rem; font-size: .92rem; }
 .keynote-row { border-inline-start: 3px solid var(--red); padding-inline-start: max(calc(clamp(.75rem, 2.8vw, 2rem) - 3px), 0px); grid-template-columns: clamp(6.2rem, 20.05%, 12rem) minmax(0, 1fr); }
 .tag { display: inline-block; margin-inline-start: .4rem; padding: .08rem .35rem; color: var(--rust); background: #f9e7e2; font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; }
-.session-heading { margin-top: 1.75rem; background: var(--navy); color: #fff; padding-block: .75rem; }
-.session-heading .time { color: var(--gold); }
+.session-heading { margin-top: 1.75rem; background: #d8eef9; color: #183750; padding-block: .75rem; }
+.session-heading .time { color: #214766; }
 .session-heading h3 { font-size: .79rem; letter-spacing: .09em; text-transform: uppercase; }
 .agenda-end { margin-top: 1.25rem; }
 
@@ -148,3 +148,17 @@ h2 { font: 400 clamp(2.75rem, 5.6vw, 5rem)/.96 var(--serif); letter-spacing: -.0
 .calendar-options a { display: block; padding: .78rem 1rem; text-decoration: none; }
 .calendar-options a + a { border-top: 1px solid var(--line); }
 .calendar-options a:hover, .calendar-options a:focus-visible { background: #f8d8c9; }
+.header-inner {border-bottom:1px solid var(--line)}
+.brand img {display:none}
+.hero {background:white;color:var(--ink)}
+.hero-layout {grid-template-columns:minmax(0,1fr) 22rem; gap:clamp(2rem,6vw,6rem);min-height:0;padding-block:clamp(4rem,8vw,8rem)}
+.hero h1 {width:100%;margin:0}
+.hero h1 img {filter:none;mix-blend-mode:normal}
+.hero-edition {color:var(--rust);margin-bottom:1.35rem}
+.hero-details {padding:0;border:none}
+.hero-details p:first-child {font:400 1.85rem/1.2 var(--serif);letter-spacing:-.04em}
+.hero-details p+p {color:var(--muted);margin-top:.35rem}
+.button-light {color:var(--navy);border-color:var(--navy)}
+.button-light:hover {color:white;background:var(--navy)}
+.keynote {margin-top:0}
+@media(max-width:950px){.hero-layout {grid-template-columns:1fr;justify-items:center;gap:2.3rem;padding-block:3rem}.hero h1{max-width:39rem}.hero-copy{text-align:center}.hero-edition,.hero-actions{justify-content:center}.hero-details p:first-child{font-size:clamp(1.4rem,5.5vw,1.85rem)}}
