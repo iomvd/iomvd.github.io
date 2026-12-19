@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//IO MVD//Industrial Organization Montevideo//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Montevideo
+BEGIN:STANDARD
+DTSTART:20150308T020000
+TZOFFSETFROM:-0200
+TZOFFSETTO:-0300
+TZNAME:UYT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:io-mvd-2026-12-23@io-mvd
+DTSTAMP:20261219T160733Z
+DTSTART;TZID=America/Montevideo:20261223T090000
+DTEND;TZID=America/Montevideo:20261223T131500
+SUMMARY:IO MVD 2026 — Industrial Organization Montevideo
+LOCATION:Salón 1\, EIP building\, Lauro Müller 1921\, Montevideo\,
+  Uruguay
+DESCRIPTION:Welcome breakfast starts at 9:00. Closing is at 13:05\,
+  followed by lunch at 13:15. All times are local to Montevideo.
+END:VEVENT
+END:VCALENDAR
